@@ -1,44 +1,15 @@
 name: CI
-
 on:
   push:
     branches: [main]
   pull_request:
-    branches: [main]
-
 permissions:
-  contents: read #  to fetch code (actions/checkout)
-
+  contents: read
 jobs:
-  build:
-    runs-on: ubuntu-latest
-
-    strategy:
-      matrix:
-        node-version: [14.x, 16.x, 18.x, 19.x]
-        # See supported Node.js release schedule at https://nodejs.org/en/about/releases/
-
-    steps:
-      - name: Check out repository code
-        uses: actions/checkout@v3
-
-      - name: Use Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v3
-
-      - name: Use latest pnpm
-        run: npm i -g pnpm@latest --registry=https://registry.npmjs.org
-
-      - name: Install dependencies
-        run: pnpm install
-
-      - name: Build
-        run: pnpm run build
-
-      - name: Lint
-        run: pnpm run lint
-
-      - name: Test
-        run: pnpm run test --ci --coverage
-
-      - name: Codecov
-        run: npx codecov
+  ci:
+    permissions:
+      contents: read
+    uses: unabandoned/.github/.github/workflows/reusable-ci.yml@a2d213ec3bf7e6cf69fccb248c9ddbf2e8518158 # main
+    with:
+      node-versions: '[22, 24]'
+      has-build: false

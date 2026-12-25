@@ -21,6 +21,17 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 
 
+## [9.0.0](https://github.com/unabandoned/svgr/compare/svgr-webpack-v8.1.0...svgr-webpack-v9.0.0) (2026-12-25)
+
+
+### ⚠ BREAKING CHANGES
+
+* onboard as @unabandoned/svgr-webpack in one package ([#1](https://github.com/unabandoned/svgr/issues/1))
+
+### Features
+
+* onboard as @unabandoned/svgr-webpack in one package ([#1](https://github.com/unabandoned/svgr/issues/1)) ([cf096df](https://github.com/unabandoned/svgr/commit/cf096df66d8c76b094f126cd5f84eedcd8fc8433))
+
 ## [8.0.1](https://github.com/gregberge/svgr/compare/v8.0.0...v8.0.1) (2023-05-09)
 
 

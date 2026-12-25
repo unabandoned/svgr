@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/svgr-webpack",
-  "version": "8.1.0",
+  "version": "9.0.0",
   "description": "A webpack loader that turns SVG files into React components",
   "homepage": "https://github.com/unabandoned/svgr#readme",
   "repository": {

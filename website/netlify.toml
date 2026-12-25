@@ -1,4 +1,0 @@
-[build]
-  base = "website/"
-  publish = "public/"
-  command = "npm ci && npm run build"

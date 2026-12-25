@@ -1,0 +1,26 @@
+schema: 1
+
+package: "@unabandoned/svgr-webpack"
+
+upstream:
+  repo: gregberge/svgr
+  reason: "no release since 8.1.0 in August 2023"
+
+summary: >-
+  A webpack loader that turns SVG files into React components, with SVGO and Babel built
+  in.
+
+why-forked: >-
+  Docusaurus 3 imports SVGs as components through @svgr/webpack, and upstream holds it on
+  Babel 7, SVGO 3 and cosmiconfig 8. The fork moves them to their current majors, and
+  folds the thirteen @svgr packages behind the loader into one so there is one package to
+  maintain instead of fourteen.
+
+used-by:
+  - consumer: TheTechNetwork/obico-server
+    purpose: >-
+      the documentation website, through @docusaurus/plugin-svgr
+
+status: active
+
+tags: [webpack, loader, svg, react, docusaurus]

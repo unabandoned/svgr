@@ -21,6 +21,13 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 
 
+## [9.0.1](https://github.com/unabandoned/svgr/compare/svgr-webpack-v9.0.0...svgr-webpack-v9.0.1) (2026-12-27)
+
+
+### Bug Fixes
+
+* build SVGs that contain negative numbers ([#6](https://github.com/unabandoned/svgr/issues/6)) ([5effd07](https://github.com/unabandoned/svgr/commit/5effd071e761b10bdcf6bf5bd8d3e078914c4e36))
+
 ## [9.0.0](https://github.com/unabandoned/svgr/compare/svgr-webpack-v8.1.0...svgr-webpack-v9.0.0) (2026-12-25)
 
 

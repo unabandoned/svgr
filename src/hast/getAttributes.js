@@ -44,7 +44,7 @@ const getValue = (key, value) => {
   }
 
   if (typeof value === 'number' || isNumeric(value)) {
-    return t.jsxExpressionContainer(t.numericLiteral(Number(value)))
+    return t.jsxExpressionContainer(t.valueToNode(Number(value)))
   }
 
   return t.stringLiteral(replaceSpaces(value))

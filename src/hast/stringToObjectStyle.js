@@ -31,9 +31,9 @@ const formatKey = (key) => {
  * Format style value into JSX style object value.
  */
 const formatValue = (value) => {
-  if (isNumeric(value)) return t.numericLiteral(Number(value))
+  if (isNumeric(value)) return t.valueToNode(Number(value))
   if (isConvertiblePixelValue(value))
-    return t.numericLiteral(Number(trimEnd(value, 'px')))
+    return t.valueToNode(Number(trimEnd(value, 'px')))
   return t.stringLiteral(value)
 }
 

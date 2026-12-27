@@ -75,6 +75,24 @@ test('titleProp and descProp', async () => {
   )
 })
 
+test('negative numbers', async () => {
+  const code = await component(
+    '<svg viewBox="0 0 9 9"><path x="-1" y="-1.5" style="z-index:-2" d="M0 0h1"/></svg>',
+    {
+      svgo: false,
+      replaceAttrValues: { '0 0 9 9': -4 },
+    },
+  )
+  for (const part of ['x={-1}', 'y={-1.5}', 'zIndex: -2', 'viewBox={-4}']) {
+    assert.ok(code.includes(part), `${part}\nis not in\n${code}`)
+  }
+
+  assert.match(
+    await component(svg, { icon: -3 }),
+    /<svg xmlns="[^"]+" viewBox="0 0 10 10" width=\{-3\} height=\{-3\}/,
+  )
+})
+
 test('dimensions and icon', async () => {
   const sized =
     '<svg width="24" height="24" viewBox="0 0 24 24"><path d="M0 0h1"/></svg>'

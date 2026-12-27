@@ -6,7 +6,7 @@ const getValue = (raw) => {
   if (raw === undefined) return t.stringLiteral('1em')
   switch (typeof raw) {
     case 'number':
-      return t.jsxExpressionContainer(t.numericLiteral(raw))
+      return t.jsxExpressionContainer(t.valueToNode(raw))
     case 'string':
       return t.stringLiteral(raw)
     default:

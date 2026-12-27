@@ -12,7 +12,7 @@ const addJSXAttribute = (_, opts) => {
     }
 
     if (typeof value === 'number') {
-      return t.jsxExpressionContainer(t.numericLiteral(value))
+      return t.jsxExpressionContainer(t.valueToNode(value))
     }
 
     if (typeof value === 'string' && literal) {

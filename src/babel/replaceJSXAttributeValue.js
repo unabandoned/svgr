@@ -15,7 +15,7 @@ const addJSXAttribute = (api, opts) => {
     }
 
     if (typeof value === 'number') {
-      return t.jsxExpressionContainer(t.numericLiteral(value))
+      return t.jsxExpressionContainer(t.valueToNode(value))
     }
 
     return null
